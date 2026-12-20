@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+#define NUM 5
+
+void showfoods(string food[])
+{
+	for (int i = 0;i < NUM;i++)
+	{
+		cout << food[i] << endl;
+	}
+}
+
+int main()
+{
+	string food[NUM];
+
+	for (int i = 0; i < NUM; i++)
+	{
+		cout << "Food " << i + 1 << ": ";
+		cin >> food[i];
+	}
+
+	cout << "Your favourite foods are: " << endl;
+	showfoods(food);
+}
