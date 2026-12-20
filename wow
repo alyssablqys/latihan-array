@@ -1,0 +1,56 @@
+#include <iostream>
+using namespace std;
+
+#define NUM 5
+
+void showlists(string item[])
+{
+	for (int i = 0;i < NUM;i++)
+	{
+		cout << item[i]<<endl;
+	}
+}
+
+bool checkitems(string item[], string search)
+{
+	for (int i = 0;i < NUM;i++)
+	{
+		if (item[i]==search)
+		{
+			return true;
+		}
+	}
+	return false;
+}
+
+int main()
+{
+	while (true)
+	{
+		string items[NUM];
+
+		for (int i = 0; i < NUM; i++)
+		{
+			cout << "Item " << i + 1 << ": ";
+			cin >> items[i];
+		}
+
+		cout << "Items: " << endl;
+		showlists(items);
+
+		string search;
+		cout << "What item are you searching for?" << endl;
+		cin >> search;
+
+		bool result = checkitems(items, search);
+		if (result)
+		{
+			cout << "item found!";
+		}
+
+		else
+		{
+			cout << "item not found";
+		}
+	}
+}
