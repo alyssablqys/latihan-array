@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+#define NUM 5
+
+double max(double zahl[])
+{
+	double maximum = zahl[0];
+
+	for (int i = 0;i < NUM;i++)
+	{
+		if (zahl[i] > maximum)
+		{
+			maximum=zahl[i];
+		}
+	}
+	return maximum;
+}
+
+int main()
+{
+	int i;
+	double zahl[NUM];
+	for (i = 0;i < NUM;i++)
+	{
+		cout << "Zahl " << i + 1 << ": ";
+		cin >> zahl[i];
+	}
+
+	double result = max(zahl);
+	cout << "Die groesste Zahl ist: " << result;
+}
