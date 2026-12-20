@@ -1,0 +1,41 @@
+#include <iostream>
+using namespace std;
+
+#define NUM 5
+
+bool searchname(string names[], string search)
+{
+	for (int i = 0;i < NUM;i++)
+	{
+		if (names[i]==search)
+		{
+			return true;
+		}
+	}
+	return false;
+}
+
+int main()
+{
+	string names[NUM];
+
+	for (int i = 0; i < NUM; i++)
+	{
+		cout << "Name " << i + 1 << ": ";
+		cin >> names[i];
+	}
+
+	string search;
+	cout << "Welchen Namen suchen Sie?" << endl;
+	cin >> search;
+
+	if (bool result=searchname(names, search))
+	{
+		cout << "Name gefunden!";
+	}
+	
+	else
+	{
+		cout << "Name nicht gefunden!";
+	}
+}
