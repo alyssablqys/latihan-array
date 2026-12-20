@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+#define NUM 5
+
+double average(double zahl[],int size)
+{
+	double summe = 0;
+
+	for (int i = 0;i < NUM;i++)
+	{
+		summe = summe + zahl[i];
+	}
+
+	return summe / size;
+}
+
+int main()
+{
+	int i;
+	double zahl[NUM];
+
+	for (i = 0;i < NUM;i++)
+	{
+		cout << "Zahl " << i + 1 << ": ";
+		cin >> zahl[i];
+	}
+
+	double messwert = average(zahl, NUM);
+
+	cout << "Durschnitt: " << messwert;
+}
